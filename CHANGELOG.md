@@ -2,6 +2,11 @@
 
 This journal summarizes selected developments from the private engineering ecosystem. Entries describe milestones, not public source releases or a complete mirror of private commits.
 
+## December 24, 2026 — Cerberus Defense Grid
+
+- Combined security alerts, network activity, per-port power and UPS status in a rotating display. The power view distinguishes measured consumption from reserved capacity.
+- Published a [dashboard gallery](https://arishrustami.github.io/cerberus-dashboard/#gallery) and [interactive simulation](https://arishrustami.github.io/cerberus-dashboard/demo.html) with fictional readings. Visitors can explore an outage and restore simulated devices without access to private systems.
+
 ## December 17, 2026 — Public project launch and development update
 
 - Established this public documentation repository, separate from private systems and operational source.

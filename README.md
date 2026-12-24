@@ -24,7 +24,7 @@ Hermes is the shared infrastructure foundation for five specialized divisions. E
 | --- | --- | --- |
 | **Hermes** — Core infrastructure | Self-hosted services, infrastructure management, storage and operational resilience | Operational, evolving |
 | **Argus** — Network Intelligence | Asset inventory, network relationships and infrastructure awareness | Operational foundation, evolving |
-| **Cerberus** — Defense Grid | Defensive security monitoring and authorized security automation | Operational foundation; experimental workflows |
+| **[Cerberus](https://arishrustami.github.io/cerberus-dashboard/)** — Defense Grid | Defensive security monitoring and authorized security automation | Operational foundation; [interactive simulation](https://arishrustami.github.io/cerberus-dashboard/demo.html) |
 | **Thoth** — Learning Path | Structured learning, practice, educational progression and achievement governance | Operational, evolving |
 | **FORGE** — Robotics and STEM | Electronics inventory, practical engineering, robotics and project-based learning | Active development |
 | **FINANCE** — Financial Management | Private account organization, budgeting, receipts, obligations and projections | Operational prototype, evolving |
@@ -44,7 +44,7 @@ Hermes is the shared infrastructure foundation for five specialized divisions. E
 | --- | --- |
 | Hermes | Expanded service visibility, system-health dashboard, environmental monitoring and secure local access. Continued storage recovery and backup verification. |
 | Argus | Continued centralized network asset inventory and infrastructure visibility with NetBox. |
-| Cerberus | Validated selected defensive endpoint response workflows in an authorized lab; continued security telemetry and a limited detection pilot. |
+| Cerberus | Validated selected defensive endpoint response workflows in an authorized lab; continued security telemetry and a limited detection pilot. Added rotating views for security alerts, network activity and backup power. |
 | Thoth | Centralized learning progression, practical daily learning and responsibilities, achievement and streak governance, and FORGE integration. |
 | FORGE | Organized robotics component inventory; introduced a seven-level engineering pathway and project-based learning. |
 | FINANCE | Added interactive balance reconciliation, local receipt recognition with human verification, duplicate checks, recurring obligations and projections. |
