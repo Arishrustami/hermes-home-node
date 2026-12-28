@@ -2,6 +2,13 @@
 
 This journal summarizes selected developments from the private engineering ecosystem. Entries describe milestones, not public source releases or a complete mirror of private commits.
 
+## December 28, 2026 — Recovery, learning and household tools
+
+- Added monitoring for shared storage failures and safety checks that pause backups when storage is unavailable. Tested the recovery logic using isolated exercises.
+- Expanded the Operations Center with service and protocol explanations, cloud study cards and two illustrated Network+ and Security+ field guides for private study.
+- Connected THOTH parent review, active recall and learning progress with the course catalog. Expanded AGORA merchant, inventory and marketplace activities.
+- Extended FINANCE with receipt review, document archiving, import checks and duplicate detection.
+
 ## December 24, 2026 — Cerberus Defense Grid
 
 - Combined security alerts, network activity, per-port power and UPS status in a rotating display. The power view distinguishes measured consumption from reserved capacity.
